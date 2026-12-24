@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ["main"] # Change to 'master' if that is your default branch
+    branches: ["master"] # Change to 'master' if that is your default branch
 
 permissions:
   contents: read
