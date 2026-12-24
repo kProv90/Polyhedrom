@@ -1,0 +1,1 @@
+import{A as e,K as t,T as n,V as r,k as i}from"./index-2GoHWgV9.js";import{t as a}from"./QBtn-DsJPg542.js";import{t as o}from"./QPage-DcXhmM1u.js";var s=e({__name:`second`,setup(e){return(e,s)=>(r(),n(o,{class:`flex flex-center`},{default:t(()=>[i(a,{color:`secondary`,to:`/`,label:`Go to Index Page`,"no-caps":``})]),_:1}))}});export{s as default};
