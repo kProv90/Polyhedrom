@@ -1,6 +1,8 @@
 .DS_Store
 .thumbs.db
+.github
 node_modules
+dist
 
 # .env files
 .env*

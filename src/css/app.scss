@@ -1,1 +1,34 @@
+//Expanded Helper Classes
+
+.text-foreground {
+  color: $foreground;
+}
+.bg-selection {
+  background: $selection;
+}
+.text-comment {
+  color: $comment;
+}
+.border-line {
+  border: 1px solid $line;
+}
+
+.text-tertiary {
+  color: $tertiary;
+}
+.bg-tertiary {
+  background: $tertiary;
+}
+
 // app global css
+.q-page-container {
+  background: #191a21;
+}
+
+.q-header--bordered {
+  border-bottom: 1px solid rgba(#2a3342, 1);
+}
+
+.text-foreground {
+  color: #f8f8f2 !important; // Dracula foreground
+}
